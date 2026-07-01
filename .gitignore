@@ -1,0 +1,12 @@
+# Ignore volatile UI-related state and caches
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# Ignore local sync/backup plugin logs
+.obsidian-git-data
+
+# Ignore system garbage files
+.trash/
+.DS_Store
+Thumbs.db
