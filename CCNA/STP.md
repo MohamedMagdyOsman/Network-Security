@@ -75,3 +75,5 @@ If costs or metrics match identically during calculations, switches resolve ties
 2. **Lowest Root Path Cost**: Selects the interface providing the shortest topological distance.
 3. **Lowest Sender Bridge ID**: Favors the neighboring switch that holds the lower physical MAC/Priority.
 4. **Lowest Sender Port ID**: Resolves internal multi-link ties using the neighbor's internal interface priority and index (e.g., `128.1` beats `128.2`).
+
+
