@@ -10,8 +10,6 @@
 3. The FortiGate translates the public destination IP to a private internal IP.
 4. The firewall policy checks for permission and forwards the packet.
 
-![[DNAT.png]]
-
 ---
 
 ## Configuration Steps
@@ -97,7 +95,7 @@ Run these commands in the FortiGate CLI to troubleshoot DNAT issues:
 
 ## Lab 
 
-![[DNAT Lab.png]]
+<img src="images/DNAT-Lab.png" />
 
 ### Steps to build the lab
 

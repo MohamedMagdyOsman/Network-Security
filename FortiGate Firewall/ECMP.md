@@ -113,7 +113,7 @@ diagnose sys session list
 
 ## Lab
 
-![[DMZ Lab.png]]
+<img src="images/DMZ-Lab.png" alt="ECMP Lab Image" />
 
 ### Steps to build
 

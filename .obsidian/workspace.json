@@ -11,10 +11,14 @@
             "id": "e35ea5900528e79f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "CCNA/STP.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "STP"
             }
           }
         ]
@@ -179,17 +183,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "385ba824b3863f36",
+  "active": "e35ea5900528e79f",
   "lastOpenFiles": [
-    "FortiGate Firewall/ECMP.md",
-    "FortiGate Firewall/images/DMZ Lab.png",
-    "FortiGate Firewall/Destination NAT.md",
-    "FortiGate Firewall/images/DNAT Lab.png",
-    "FortiGate Firewall/images/DNAT.png",
-    "FortiGate Firewall/images",
+    "CCNA/images/STP.jpg",
+    "CCNA/images/STP.jpg.fdmdownload",
+    "CCNA/VLAN.md",
     "CCNA/STP.md",
     "FortiGate Firewall/Basics.md",
-    "CCNA/VLAN.md",
+    "FortiGate Firewall/Destination NAT.md",
+    "FortiGate Firewall/ECMP.md",
+    "FortiGate Firewall/images/DMZ-Lab.png",
+    "FortiGate Firewall/images/DNAT-Lab.png",
+    "FortiGate Firewall/images/DNAT.png",
+    "FortiGate Firewall/images",
     "CCNA/images/STP.png",
     "CCNA/images",
     "FortiGate Firewall",

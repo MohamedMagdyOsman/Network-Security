@@ -25,7 +25,7 @@ The STP algorithm disables redundant paths, leaving a single loop-free tree stru
                 (Blocked)
 ```
 
-![[STP.png|587]]
+<img src="images/STP.jpg" />
 
 ### The 4 Interface Port States
 Port progression ensures a loop is not created during topology convergence:
